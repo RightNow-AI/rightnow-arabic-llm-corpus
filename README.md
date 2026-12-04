@@ -15,7 +15,7 @@
 
 This repository contains a comprehensive Arabic text dataset specifically curated for training and fine-tuning Large Language Models (LLMs). The dataset represents one of the largest collections of high-quality Arabic text available for machine learning research and commercial applications.
 
-**Collected by [RightNow AI](https://rightnowai.co/) team** - RightNow AI is the first GPU-powered AI code editor, providing 180x more powerful AI assistance for your entire codebase.
+**Collected by the [RightNow AI](https://rightnowai.co/) team.** RightNow AI is a YC-backed GPU research lab.
 
 ## Dataset Statistics
 
@@ -188,7 +188,7 @@ We welcome contributions to improve the dataset quality and coverage:
 
 ## Contact
 
-**RightNow AI** - The first GPU-powered AI code editor, providing 180x more powerful AI assistance
+**RightNow AI**, a YC-backed GPU research lab.
 
 - Website: [https://rightnowai.co/](https://rightnowai.co/)
 - Documentation: [https://docs.rightnowai.co/](https://docs.rightnowai.co/)
@@ -200,7 +200,7 @@ We welcome contributions to improve the dataset quality and coverage:
 
 This corpus was collected through the collaborative efforts of:
 
-- **[RightNow AI](https://rightnowai.co/)** - The first GPU-powered AI code editor, providing 180x more powerful AI assistance for your entire codebase
+- **[RightNow AI](https://rightnowai.co/)**, a YC-backed GPU research lab
 
 Special thanks to:
 - The Arabic language community for content creation
